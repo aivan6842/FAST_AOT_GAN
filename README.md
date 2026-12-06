@@ -37,9 +37,9 @@ $$
 The papers define the additional training objectives as:
 
 $$
-\mathcal{L}_{\mathrm{MLKD}} = \operatorname{MSE}\!\left(
-\operatorname{concat}[y_2,y_4,y_6,y_8],
-\operatorname{concat}[\hat y_1,\hat y_2,\hat y_3,\hat y_4]\right)
+\mathcal{L}_{\mathrm{MLKD}} = \mathrm{MSE}\left(
+\mathrm{concat}[y_2,y_4,y_6,y_8],
+\mathrm{concat}[\hat y_1,\hat y_2,\hat y_3,\hat y_4]\right)
 $$
 
 $$
